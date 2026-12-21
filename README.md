@@ -1,7 +1,7 @@
 <h1 align="center">Hello, I'm Marcel</h1>
 <h3 align="center">Developer Junior from Indonesia</h3>
 
-- ⚡ Fun fact **I understand coding and programming, but I’m also a bit lazy—so I combined those two worlds, and the result is automation.**
+- ⚡ Fun fact **I understand coding and programming, but I’m also a bit lazy—so I combined those two worlds, and the result is automation, Honestly, I’m still learning, and I’m 18 years old.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
