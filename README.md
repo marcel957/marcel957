@@ -1,6 +1,6 @@
 # Hi, I'm Marcel 👋
 
-Junior backend developer from Pekanbaru, Indonesia. Currently studying D3 Informatics Management at Politeknik LP3I Pekanbaru.
+Junior backend developer from Pekanbaru, Indonesia. Currently studying D2 Informatics Management at Politeknik LP3I Pekanbaru.
 
 I enjoy backend logic, servers, and infrastructure. I understand coding — and I'm a bit lazy — so I automate repetitive work. Still learning, especially DevOps and cloud.
 
