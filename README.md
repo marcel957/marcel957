@@ -32,7 +32,7 @@ I enjoy backend logic, servers, and infrastructure. I understand coding — and 
 
 | Project | Description |
 |---|---|
-| **[Papibros](https://github.com/marcel957/mini-game-project)** | Pixel platformer multiplayer — Phaser 3, Vite, MQTT rooms, optional FastAPI backend. Play at [papibros.vercel.app](https://papibros.vercel.app). |
+| **[Papibros](https://github.com/marcel957/papibros)** | Pixel platformer multiplayer — Phaser 3, Vite, MQTT rooms, optional FastAPI backend. Play at [papibros.vercel.app](https://papibros.vercel.app). |
 | **[code-smk](https://github.com/marcel957/code-smk)** | PHP + MySQL web apps from SMK: parking system, library, PlayStation rental, and sales. |
 
 ## Connect
